@@ -1,0 +1,5 @@
+mcp==2.4.0
+httpx==0.28.1
+feedparser==6.0.14
+pydantic==2.14.4
+beautifulsoup4==4.13.1
